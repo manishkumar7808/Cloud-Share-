@@ -1,0 +1,7 @@
+node_modules/
+target/
+.idea/
+.DS_Store
+__MACOSX/
+upload/
+.env
